@@ -72,41 +72,39 @@
     font-size: 2vh;
 }
 .topnav {
-    clear: both;
-    overflow: hidden;
-    background-color: #2E1F1A;
-    margin-top: 20px;
+  clear: both;
+  display: flex;
+  background-color: #2E1F1A;
+  margin-top: 20px;
 }
-    
-    .topnav a {
-        float: left;
-        display: inline-block;
-        color: White;
-        text-align: center;
-        padding: 2vh 6vh;
-        text-decoration: none;
-        font-weight: bold;
-        font-size: 2vh;
-        width: 18vh;
-        border: 2px solid #FFFFFF;
-        margin: 4px;
-        background: linear-gradient(to right, #EADCC9 50%, transparent 50%);
-        background-size: 200% 100%;
-        background-position: right bottom;
-        transition: background-position 0.3s ease, color 0.3s ease;
-    }
 
-        .topnav a:hover {
-            
-            background-position: left bottom;
-            color: #7A4E37; 
-        }
-        .topnav a:active {
-            transform: scale(0.95) !important;
-            background-color: #3D2314 !important;
-            color:white !importnat;
-            transition: transform 0.1s ease;
-        }
+.topnav a {
+  flex: 1;
+  color: White;
+  text-align: center;
+  padding: 2vh 1vh;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 2vh;
+  border: 2px solid #FFFFFF;
+  margin: 4px;
+  background: linear-gradient(to right, #EADCC9 50%, transparent 50%);
+  background-size: 200% 100%;
+  background-position: right bottom;
+  transition: background-position 0.3s ease, color 0.3s ease;
+}
+
+.topnav a:hover {
+  background-position: left bottom;
+  color: #7A4E37;
+}
+
+.topnav a:active {
+  transform: scale(0.95) !important;
+  background-color: #3D2314 !important;
+  color: white !important;
+  transition: transform 0.1s ease;
+}
 .about-btn {
     display: inline-block;
     background-color: #7A4E37;
