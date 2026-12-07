@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <title>Work For Us! - Hot Beans Web</title>
+    <link rel="stylesheet" type="text/css" href="Styles/Unit6_Style.css" />
+</head>
+<body class="about-page">
+    <header class="about-header">
+        <p class="about-tagline">Your Journey to become a Web Development Master starts here!</p>
+        <hr class="about-divider" />
+        <nav class="about-nav">
+            <a href="index.html">Home Page</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="OurCourses.html">Our Courses</a>
+            <a href="MeetTheTeam.html">Meet The Team</a>
+            <a href="CurrentVacancies.html">Current Vacancies</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </nav>
+    </header>
+    <div class="row">
+        <div class="columnLeft"></div>
+
+        <div class="columnCentre">
+            <h1>Work For The Hot Beans Company</h1>
+            <h2>Please complete the following online application form</h2>
+            <h2>All fields marked with a * are required</h2>
+
+            <form name="VacancyApplicationForm" action="ThankYou.html" method="get" onsubmit="return ValidateVacancyForm()">
+
+                <p>
+                    <label for="fname">* First Name:</label>
+                    <input type="text" id="fname" name="fname" /><br />
+                    <span id="fnameError" class="Error"></span>
+                </p>
+                <p>
+                    <label for="sname">* Last Name:</label>
+                    <input type="text" id="sname" name="sname" /><br />
+                    <span id="snameError" class="Error"></span>
+                </p>
+                <p>
+                    * Are you a UK resident?
+                    <input type="radio" id="ukResidentYes" name="ukResident" value="Yes" />
+                    <label for="ukResidentYes">Yes</label>
+                    <input type="radio" id="ukResidentNo" name="ukResident" value="No" />
+                    <label for="ukResidentNo">No</label><br />
+                    <span id="ukResidentError" class="Error"></span>
+                </p>
+                <p>
+                    <label for="telNo">* Telephone contact details:</label>
+                    <input type="tel" id="telNo" name="telNo" /><br />
+                    <span id="telNoError" class="Error"></span>
+                </p>
+                <p>
+                    <label for="JobType">* Select the job:</label>
+                    <select name="JobType" id="JobType">
+                        <option value="">-- Choose a job --</option>
+                        <option value="Apprentice Web Developer">Apprentice Web Developer</option>
+                        <option value="Web Project Manager">Web Project Manager</option>
+                        <option value="Quality Assurance Tester">Quality Assurance Tester</option>
+                        <option value="Junior Web Developer">Junior Web Developer</option>
+                        <option value="Graphic/Web Designer">Graphic/Web Designer</option>
+                        <option value="Solution/Technical Architect">Solution/Technical Architect</option>
+                    </select><br />
+                    <span id="JobTypeError" class="Error"></span>
+                </p>
+                <p>
+                    <label for="txtAnyOtherInfo">Other information to support your application:</label><br />
+                    <textarea id="txtAnyOtherInfo" name="txtAnyOtherInfo" rows="4" cols="50"></textarea>
+                </p>
+                <p><button type="submit">Apply Now</button></p>
+            </form>
+        </div>
+
+        <div class="columnRight"></div>
+    </div>
+
+    <script src="WorkForUs.js"></script>
+    <footer class="site-footer">
+        <p>Have questions about which course is right for you? <a href="ContactUs.html">Contact Us</a></p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                <img src="Images/linklogo.png" alt="LinkedIn" width="28" height="28" />
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <img src="Images/instalogo.png" alt="Instagram" width="28" height="28" />
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                <img src="Images/fblogo.png" alt="FaceBook" width="28" height="28" />
+            </a>
+            <a href="https://x.com/?lang=en" target="_blank" rel="noopener noreferrer">
+                <img src="Images/twitlogo.png" alt="FaceBook" width="28" height="28" />
+            </a>
+            <p class="copyright">&copy; 2026 Web Development Master. All rights reserved.</p>
+    </footer>
+</body>
+</html>
