@@ -5,7 +5,7 @@
 /***************** Style the header******************* */
 /* Create two equal columns that floats next to each other */
 .HeaderColumnLeft {
-    background-image: url('../Images/HotBeansLogo3.png');
+    background-image: url('../Images/HotBeansLogo3.webp');
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;    
